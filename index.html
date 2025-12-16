@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Zone | عالم الألعاب</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">🎮 GAMING ZONE</div>
+        <nav>
+            <a href="#hero">الرئيسية</a>
+            <a href="#prices">الأسعار</a>
+            <a href="#booking">احجز</a>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h1>أقوى تجربة ألعاب في منطقتك</h1>
+        <p>أجهزة PS5 - شاشات 4K - تكييف - مشروبات - ps4</p><br>
+        <button class="btn-main" onclick="location.href='#booking'">احجز مكانك الآن</button>
+    </section>
+
+    <section id="prices">
+        <h2>عروض اللعب</h2>
+        <div class="price-grid">
+            <div class="price-card">
+                <h3>ساعة Single</h3>
+                <p class="price-val">30 ج.م</p>
+                <p>بلاي ستيشن 5 + شاشة 50 بوصة</p>
+            </div>
+            <div class="price-card vip">
+                <h3>ساعة Multi</h3>
+                <p class="price-val">50 ج.م</p>
+                <p>لعب جماعي (حتى 4 أفراد)</p>
+            </div>
+            <div class="price-card">
+                <h3>عرض الـ 5 ساعات</h3>
+                <p class="price-val">120 ج.م</p>
+                <p>وفر 30 جنيه واحصل على مشروب مجاني</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="booking">
+        <div class="form-container">
+            <h2>بيانات الحجز</h2>
+            <form id="whatsappForm">
+                <label>الاسم بالكامل:</label>
+                <input type="text" id="name" placeholder="مثال: أحمد محمد" required>
+
+                <label>نوع الجهاز:</label>
+                <select id="type">
+                    <option value="PS5 العادي">PS5 العادي</option>
+                    <option value="غرفة VIP">غرفة VIP</option>
+                </select>
+
+                <label>وقت الحجز:</label>
+                <input type="time" id="time" required>
+
+                <button type="submit" class="btn-main full-width">إرسال عبر واتساب ✅</button>
+            </form>
+        </div>
+    </section>
+    <section id="menu">
+        <h2>قائمة المشروبات والوجبات</h2>
+        <div class="menu-tabs">
+            <button class="tab-btn active" onclick="filterMenu('all')">الكل</button>
+            <button class="tab-btn" onclick="filterMenu('drinks')">مشروبات</button>
+            <button class="tab-btn" onclick="filterMenu('snacks')">سناكس</button>
+        </div>
+
+        <div class="menu-grid" id="menuItems">
+            <div class="menu-item drinks">
+                <div class="item-info">
+                    <h3>قهوة تركي</h3>
+                    <span class="item-price">15 ج.م</span>
+                </div>
+            </div>
+
+            <div class="menu-item drinks">
+                <div class="item-info">
+                    <h3>ريد بول</h3>
+                    <span class="item-price">45 ج.م</span>
+                </div>
+            </div>
+
+            <div class="menu-item snacks">
+                <div class="item-info">
+                    <h3>ساندوتش برجر</h3>
+                    <span class="item-price">60 ج.م</span>
+                </div>
+            </div>
+
+            <div class="menu-item snacks">
+                <div class="item-info">
+                    <h3>إندومي نودلز</h3>
+                    <span class="item-price">25 ج.م</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <p>جميع الحقوق محفوظة © 2025 - Gaming Zone</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
